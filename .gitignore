@@ -1,0 +1,28 @@
+# Models
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Excel files
+*.xlsx
+
+# Virtual environments
+venv/
+venv_1/
+venv_eval/
+venv_random/
+
+# Logs
+logs/
+runs/
+
+# Model folders
+lora_stage1_*/
+lora_stage2_*/
+merged_stage2_model*/
+
+# Python cache
+__pycache__/
+*.pyc
